@@ -37,9 +37,9 @@
    "location_in_file": "Hoja 'Población al 30 de junio', bloques Hombres y Mujeres",
    "raw_files": [
     {
-     "path": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
-     "sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-     "retrieved_at": "2026-11-01",
+     "path": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
+     "sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+     "retrieved_at": "2026-11-30",
      "retrieved_by": "script"
     }
    ]
@@ -47,9 +47,9 @@
  ],
  "raw_files": [
   {
-   "path": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
-   "sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-   "retrieved_at": "2026-11-01",
+   "path": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
+   "sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+   "retrieved_at": "2026-11-30",
    "retrieved_by": "script"
   }
  ],

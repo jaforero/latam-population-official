@@ -24,9 +24,9 @@
    "year_from": 1992,
    "year_to": 2024,
    "access_method": "XLSX",
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
-   "raw_sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-   "retrieved_at": "2026-11-01",
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
+   "raw_sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+   "retrieved_at": "2026-11-30",
    "retrieved_by": "script",
    "location_in_file": "Hoja 'Población al 30 de junio', fila Total",
    "note": null,
@@ -47,9 +47,9 @@
    "year_from": 2025,
    "year_to": 2070,
    "access_method": "XLSX",
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
-   "raw_sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-   "retrieved_at": "2026-11-01",
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx",
+   "raw_sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+   "retrieved_at": "2026-11-30",
    "retrieved_by": "script",
    "location_in_file": "Hoja 'Población al 30 de junio', fila Total",
    "note": null,
@@ -75,10 +75,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": null,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -90,10 +90,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.016000095274106618,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -105,10 +105,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.015388467276438833,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -120,10 +120,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.014614298920580193,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -135,10 +135,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.013856622907960858,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -150,10 +150,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.013416450341102726,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -165,10 +165,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.012949632612531126,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -180,10 +180,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.012277071620850677,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -195,10 +195,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.011841589632524352,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -210,10 +210,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.01158052621751815,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -225,10 +225,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.011088768889247813,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -240,10 +240,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010573224965964467,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -255,10 +255,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010044016871328942,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -270,10 +270,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.009770589140293273,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -285,10 +285,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.009778157624468875,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -300,10 +300,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.009789543611935292,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -315,10 +315,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010011889061500412,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -330,10 +330,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010385663114063748,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -345,10 +345,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010376978792184133,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -360,10 +360,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.01022724490268656,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -375,10 +375,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010231585601660376,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -390,10 +390,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010293662524940794,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -405,10 +405,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010811977807805295,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -420,10 +420,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.01157872734566201,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -435,10 +435,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0131490194167323,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -450,10 +450,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.014818620937296023,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -465,10 +465,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.015923974876342895,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -480,10 +480,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.015225310797507996,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -495,10 +495,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.010267994752321208,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -510,10 +510,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.008113783132680519,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -525,10 +525,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.00979609071200005,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -540,10 +540,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.008926248271653225,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -555,10 +555,10 @@
    "vintage": "Base 2024",
    "scenario": "single",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.007489383801119187,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -570,10 +570,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.006648855465002379,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -585,10 +585,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.005703492930885901,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -600,10 +600,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.005021947354536316,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -615,10 +615,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.00444896083846924,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -630,10 +630,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0038912615647259674,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -645,10 +645,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0033498677833252444,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -660,10 +660,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.002774110372510963,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -675,10 +675,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0021442908487334655,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -690,10 +690,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0014968885727160153,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -705,10 +705,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0008472696961956405,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -720,10 +720,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": 0.0002173069874249478,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -735,10 +735,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0003713034956782657,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -750,10 +750,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0009058518377627056,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -765,10 +765,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0013812299402263806,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -780,10 +780,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0017923463188829203,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -795,10 +795,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.002123225206141832,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -810,10 +810,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00238622590265114,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -825,10 +825,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.002622734635503443,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -840,10 +840,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.002854570584108096,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -855,10 +855,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0030825262472532478,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -870,10 +870,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.003309760220968183,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -885,10 +885,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.0035338842049730257,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -900,10 +900,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.003759213754335411,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -915,10 +915,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.003988044983030847,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -930,10 +930,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00422302054697421,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -945,10 +945,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.004466894657454978,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -960,10 +960,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.004724916533186074,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -975,10 +975,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00499897962934559,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -990,10 +990,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.005290698743909972,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1005,10 +1005,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.005601870537996878,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1020,10 +1020,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.005927430040252535,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1035,10 +1035,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.006266354096942872,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1050,10 +1050,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.006613501520432052,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1065,10 +1065,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.006961437115789781,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1080,10 +1080,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.007308133670845707,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1095,10 +1095,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.007647112767061315,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1110,10 +1110,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.007976351023198713,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1125,10 +1125,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00829457473791595,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1140,10 +1140,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.008602655200969145,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1155,10 +1155,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.008900032193385199,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1170,10 +1170,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00918725125656572,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1185,10 +1185,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.009465577956642046,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1200,10 +1200,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.00973670414298522,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1215,10 +1215,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.01000352160244622,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1230,10 +1230,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.010266970190197289,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   },
   {
    "iso3": "CHL",
@@ -1245,10 +1245,10 @@
    "vintage": "Base 2024",
    "scenario": "medium",
    "reference_date": "06-30",
-   "retrieved_at": "2026-11-01",
+   "retrieved_at": "2026-11-30",
    "interpolated": false,
    "growth": -0.01052953876230367,
-   "raw_file": "data/raw/CHL/chl_ine/2026-11-01_81bfc9a8393f_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
+   "raw_file": "data/raw/CHL/chl_ine/2026-11-30_2a3bc5a62a33_estimaciones-y-proyecciones-1992-2070_base-2024_tabulados.xlsx"
   }
  ]
 }

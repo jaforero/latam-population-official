@@ -1,6 +1,6 @@
 {
  "schema_version": "2.1",
- "generated_at": "2026-11-02T05:07:56+00:00",
+ "generated_at": "2026-11-30T22:32:11+00:00",
  "countries": {
   "ARG": {
    "historical": {
@@ -69,8 +69,8 @@
     "source_tier": "national",
     "institution": "INE Chile",
     "url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/proyecci%C3%B3n-base-2024/estimaciones-y-proyecciones-de-poblaci%C3%B3n-1992-2070_base-2024_tabulados.xlsx?sfvrsn=2508a40e_7",
-    "raw_sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-    "retrieved_at": "2026-11-01"
+    "raw_sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+    "retrieved_at": "2026-11-30"
    },
    "projection": {
     "source_id": "chl_ine_base2024",
@@ -78,8 +78,8 @@
     "source_tier": "national",
     "institution": "INE Chile",
     "url": "https://www.ine.gob.cl/docs/default-source/proyecciones-de-poblacion/cuadros-estadisticos/proyecci%C3%B3n-base-2024/estimaciones-y-proyecciones-de-poblaci%C3%B3n-1992-2070_base-2024_tabulados.xlsx?sfvrsn=2508a40e_7",
-    "raw_sha256": "81bfc9a8393f8631e7fd73f8fb5d9bdb36471864b18e05ad4832f2636b6d33ec",
-    "retrieved_at": "2026-11-01"
+    "raw_sha256": "2a3bc5a62a33038befd81b2613837f8fcb2362b77798087f6a73e19c626a7e01",
+    "retrieved_at": "2026-11-30"
    }
   },
   "COL": {

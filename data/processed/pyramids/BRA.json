@@ -3,7 +3,7 @@
  "iso3": "BRA",
  "name_es": "Brasil",
  "name_en": "Brazil",
- "status": "ok",
+ "status": "stale",
  "institution": "IBGE",
  "license": "ibge",
  "source_url": "https://ftp.ibge.gov.br/Projecao_da_Populacao/Projecao_da_Populacao_2024/projecoes_2024_tab2_grupo_quinquenal.xlsx",
